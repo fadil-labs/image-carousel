@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "topic": "7 rahasia rumah kelihatan mahal dengan budget pas-pasan",
+    "canvas": [1080, 1440],
+    "palette": {
+      "cream": "#F7F1E8",
+      "gold": "#E3B075",
+      "ink": "#17120E"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "assets/photos/01-hook.jpg",
+      "kicker": "TIPS HOME LIVING · 2025",
+      "headline": ["RUMAH", "KELIHATAN", "MAHAL"],
+      "highlight": "padahal budget pas-pasan",
+      "footer": "7 trik desainer di slide berikutnya",
+      "numeral": ""
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/02-lighting.jpg",
+      "numeral": "01",
+      "kicker": "PENCAHAYAAN",
+      "headline": ["Matikan", "lampu plafon"],
+      "body": "Ruang terasa mahal bukan karena terang, tapi karena gelapnya pas. Pakai 2-3 lampu meja & lantai di ketinggian berbeda, warm white 2700K.",
+      "note": "Prinsip layered lighting"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/03-curtains.jpg",
+      "numeral": "02",
+      "kicker": "GORDEN",
+      "headline": ["Gantung gorden", "sampai plafon"],
+      "body": "Pasang rod 5-10 cm di bawah plafon, bukan tepat di atas kusen. Beli kain minimal 2x lebar jendela.",
+      "note": "Plafon terasa lebih tinggi, tanpa renovasi"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/04-rug.jpg",
+      "numeral": "03",
+      "kicker": "KARPET",
+      "headline": ["Karpet kekecilan", "bikin ruangan", "terlihat murah"],
+      "body": "Minimal kaki depan sofa & kursi harus menginjak karpet. Untuk ruang tamu, mulai dari ukuran 200x290 cm.",
+      "note": "Karpet besar = ruangan terasa lebih luas"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/05-clutter.jpg",
+      "numeral": "04",
+      "kicker": "PENATAAN",
+      "headline": ["Rapi itu bukan", "berarti kosong"],
+      "body": "Tren 2025: intentional clutter. Kelompokkan barang berjumlah ganjil (3 atau 5), bedakan tinggi, satukan dalam satu nampan.",
+      "note": "Barang dipajang, bukan disembunyikan"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/06-texture.jpg",
+      "numeral": "05",
+      "kicker": "TEKSTUR",
+      "headline": ["Satu warna,", "tiga tekstur"],
+      "body": "Boucle, linen, rotan, kayu. Warna boleh sama semua, tapi teksturnya wajib beda. Ini yang bikin ruang netral terasa mahal.",
+      "note": "Bukan seperti kamar kos"
+    },
+    {
+      "type": "cta",
+      "photo": "assets/photos/07-cta.jpg",
+      "numeral": "06",
+      "kicker": "SIMPAN DULU",
+      "headline": ["Simpan buat", "referensi", "renovasi"],
+      "body": "Part 2: 7 kesalahan dekorasi yang bikin rumah justru terlihat murah.",
+      "footer": "Follow biar nggak ketinggalan",
+      "note": ""
+    }
+  ]
+}
