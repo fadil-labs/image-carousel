@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "topic": "7 kesalahan dekorasi yang bikin rumah terlihat murah",
+    "canvas": [1080, 1440],
+    "out_dir": "output/part2",
+    "palette": {
+      "cream": "#F7F1E8",
+      "gold": "#E3B075",
+      "ink": "#17120E"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "assets/photos/p2/01-hook.jpg",
+      "kicker": "PART 2 · KESALAHAN DEKORASI",
+      "headline": ["7 KESALAHAN", "BIKIN RUMAH", "MURAHAN"],
+      "highlight": "nomor 3 paling sering",
+      "footer": "Cek satu-satu di slide berikutnya",
+      "numeral": ""
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p2/02-sofa-nempel.jpg",
+      "focus": 0.62,
+      "panx": 1.0,
+      "numeral": "01",
+      "kicker": "POSISI SOFA",
+      "headline": ["Sofa nempel", "ke dinding"],
+      "body": "Taruh semua furnitur di pinggir dinding bikin tengah ruangan kosong, dan malah terasa seperti ruang tunggu. Tarik sofa 15-30 cm dari dinding.",
+      "note": "Ruang terasa lebih luas, bukan lebih sempit"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p2/03-meja-kopi.jpg",
+      "numeral": "02",
+      "kicker": "JARAK MEJA",
+      "headline": ["Meja kopi", "kejauhan dari sofa"],
+      "body": "Idealnya 35-45 cm dari tepi sofa. Lebih dari itu, ngambil minuman harus berdiri dan ruangan terasa terpisah.",
+      "note": "Dekatkan - gratis, cuma geser"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p2/04-tv-tinggi.jpg",
+      "numeral": "03",
+      "kicker": "TV KETINGGIAN",
+      "headline": ["TV kelamaan", "dipasang tinggi"],
+      "body": "Tengah layar sejajar mata saat duduk, sekitar 100-110 cm dari lantai. Bukan sejajar mata saat berdiri.",
+      "note": "Leher nggak pegal setelah 30 menit"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p2/05-satu-tinggi.jpg",
+      "numeral": "04",
+      "kicker": "TINGGI FURNITUR",
+      "headline": ["Semua furnitur", "tingginya sama"],
+      "body": "Sofa, kursi, meja, dan lemari dengan tinggi mirip bikin ruangan terasa seperti kamar hotel. Masukkan satu elemen tinggi: lampu lantai atau rak.",
+      "note": "Pecah garis horizontalnya"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p2/06-bantal.jpg",
+      "numeral": "05",
+      "kicker": "BANTAL SOFA",
+      "headline": ["Terlalu banyak", "bantal di sofa"],
+      "body": "Patokan desainer: 3 bantal untuk sofa 2 dudukan, 5 untuk sofa 3 dudukan (2 besar, 2 kecil, 1 lumbar). Kalau sampai nggak bisa duduk, kebanyakan.",
+      "note": "Sofa buat diduduki, bukan cuma dipajang"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p2/07-dinding-kosong.jpg",
+      "numeral": "06",
+      "kicker": "DINDING",
+      "headline": ["Dinding kosong", "setengah atas"],
+      "body": "Mata manusia membaca ruangan dari atas. Dinding kosong bikin ruangan terasa dingin. Isi dengan rak tinggi atau karya seni.",
+      "note": "Gantung karya: tengahnya 145 cm dari lantai"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p2/08-warna.jpg",
+      "numeral": "07",
+      "kicker": "WARNA",
+      "headline": ["Cat putih biasa", "dinding belang"],
+      "body": "Putih standar pabrik gampang kelihatan kusam dan belang. Pilih putih hangat yang ada undertone-nya, lalu pastikan warna lampu di satu ruangan tidak campur.",
+      "note": "Satu suhu warna per ruangan"
+    },
+    {
+      "type": "cta",
+      "photo": "assets/photos/p2/09-cta.jpg",
+      "numeral": "07",
+      "kicker": "SIMPAN DULU",
+      "headline": ["Cek rumahmu", "satu-satu"],
+      "body": "Part 3: ruang sempit tapi terasa luas. Trik cermin, warna, dan penyimpanan.",
+      "footer": "Follow biar nggak ketinggalan",
+      "note": ""
+    }
+  ]
+}

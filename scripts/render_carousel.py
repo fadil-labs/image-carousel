@@ -11,6 +11,7 @@ Output: output/slide-01.jpg ... slide-07.jpg
 """
 import json
 import os
+import sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -39,18 +40,22 @@ def hex2rgb(h):
     return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
 
 
-def load_base(path):
-    """Fill the 4:3 canvas with a cover-cropped photo."""
+def load_base(path, focus=0.42, panx=0.5):
+    """Fill the 4:3 canvas with a cover-cropped photo.
+
+    focus = vertical anchor of the crop (0 = top, 1 = bottom).
+    panx  = horizontal anchor of the crop (0 = left, 1 = right).
+    """
     im = Image.open(os.path.join(ROOT, path)).convert("RGB")
     src_ratio = im.width / im.height
     dst_ratio = W / H
     if src_ratio > dst_ratio:
         new_w = int(im.height * dst_ratio)
-        left = (im.width - new_w) // 2
+        left = int((im.width - new_w) * panx)
         im = im.crop((left, 0, left + new_w, im.height))
     else:
         new_h = int(im.width / dst_ratio)
-        top = int((im.height - new_h) * 0.42)
+        top = int((im.height - new_h) * focus)
         im = im.crop((0, top, im.width, top + new_h))
     return im.resize((W, H), Image.LANCZOS)
 
@@ -126,7 +131,7 @@ def rounded_pill(draw, xy, text, fnt, fg, bg, pad_x=26, pad_y=14, pad_l=None):
 def slide_cover(data, meta, total):
     cream = hex2rgb(meta["palette"]["cream"])
     gold = hex2rgb(meta["palette"]["gold"])
-    base = load_base(data["photo"]).convert("RGBA")
+    base = load_base(data["photo"], data.get("focus", 0.42), data.get("panx", 0.5)).convert("RGBA")
 
     scrim = vertical_scrim((W, H), [(0.0, 195), (0.28, 105), (0.44, 55),
                                     (0.58, 140), (0.76, 205), (1.0, 232)])
@@ -191,7 +196,7 @@ def slide_point(data, meta, index, total):
     ink = hex2rgb(meta["palette"]["ink"])
     body_col = (44, 36, 30)
 
-    photo = load_base(data["photo"]).convert("RGBA").crop((0, 0, W, PANEL_TOP))
+    photo = load_base(data["photo"], data.get("focus", 0.42), data.get("panx", 0.5)).convert("RGBA").crop((0, 0, W, PANEL_TOP))
     canvas = Image.new("RGBA", (W, H), cream + (255,))
     canvas.paste(photo, (0, 0))
 
@@ -262,17 +267,28 @@ def slide_point(data, meta, index, total):
     pill_l, pill_t, pill_r, pill_b = rounded_pill(
         d, (MARGIN, 92), label, f_kick, cream + (255,), ink + (238,))
 
-    # --- progress dots, top-right ---
-    dot_x = W - MARGIN - (total - 1) * 22
-    for i in range(total):
-        active = (i + 1) == index
-        if active:
-            d.ellipse([dot_x - 4, 104, dot_x + 16, 124], fill=(0, 0, 0, 90))
-            d.ellipse([dot_x - 2, 106, dot_x + 14, 122], fill=gold)
-        else:
-            d.ellipse([dot_x + 1, 108, dot_x + 15, 122], fill=(0, 0, 0, 80))
-            d.ellipse([dot_x + 3, 110, dot_x + 13, 120], fill=cream + (185,))
-        dot_x += 22
+    # --- progress indicator, top-right ---
+    if total > 7:
+        # too many dots to stay legible -> compact counter
+        f_cnt = font("sb", 26)
+        cur, tot = f"{index:02d}", f"/{total:02d}"
+        tot_w = text_w(d, tot, f_cnt)
+        cur_w = text_w(d, cur, f_cnt)
+        base_x = W - MARGIN - tot_w
+        d.text((base_x, 100), cur, font=f_cnt, fill=cream + (255,))
+        d.text((base_x + cur_w + 2, 100), tot, font=f_cnt, fill=cream + (150,))
+        d.line([base_x - 20, 116, base_x - 8, 116], fill=gold + (255,), width=3)
+    else:
+        dot_x = W - MARGIN - (total - 1) * 22
+        for i in range(total):
+            active = (i + 1) == index
+            if active:
+                d.ellipse([dot_x - 4, 104, dot_x + 16, 124], fill=(0, 0, 0, 90))
+                d.ellipse([dot_x - 2, 106, dot_x + 14, 122], fill=gold)
+            else:
+                d.ellipse([dot_x + 1, 108, dot_x + 15, 122], fill=(0, 0, 0, 80))
+                d.ellipse([dot_x + 3, 110, dot_x + 13, 120], fill=cream + (185,))
+            dot_x += 22
 
     # --- note pill, pinned bottom ---
     if note:
@@ -288,7 +304,7 @@ def slide_cta(data, meta, total):
     cream = hex2rgb(meta["palette"]["cream"])
     gold = hex2rgb(meta["palette"]["gold"])
     ink = hex2rgb(meta["palette"]["ink"])
-    base = load_base(data["photo"]).convert("RGBA")
+    base = load_base(data["photo"], data.get("focus", 0.42), data.get("panx", 0.5)).convert("RGBA")
     scrim = vertical_scrim((W, H), [(0.0, 175), (0.30, 150), (0.58, 175), (1.0, 220)])
     base.alpha_composite(Image.merge("RGBA", (
         Image.new("L", (W, H), 14), Image.new("L", (W, H), 11),
@@ -328,12 +344,13 @@ def slide_cta(data, meta, total):
 
 
 def main():
-    with open(os.path.join(ROOT, "content.json")) as fh:
+    src = sys.argv[1] if len(sys.argv) > 1 else "content.json"
+    with open(os.path.join(ROOT, src)) as fh:
         cfg = json.load(fh)
     meta = cfg["meta"]
     slides = cfg["slides"]
     total = len(slides)
-    out = os.path.join(ROOT, "output")
+    out = os.path.join(ROOT, meta.get("out_dir", "output"))
     os.makedirs(out, exist_ok=True)
 
     for i, s in enumerate(slides, start=1):
