@@ -60,7 +60,7 @@ def extract_caption(md_path):
     return m.group(1).strip() if m else ""
 
 
-def build(part_no, cfg):
+def build(part_no, cfg, full=False):
     slides = sorted(glob.glob(os.path.join(ROOT, cfg["dir"], cfg["pattern"])))
     if not slides:
         raise SystemExit(f"Tidak ada slide di {cfg['dir']}")
@@ -88,13 +88,15 @@ def build(part_no, cfg):
     )
 
     with zipfile.ZipFile(out_zip, "w", zipfile.ZIP_DEFLATED) as z:
+        # isi utama: gambar berurutan + caption lengkap dengan hashtag
         for p in slides:
             z.write(p, os.path.basename(p))
         z.writestr("CAPTION.txt", caption + "\n")
-        z.writestr("CARA-POSTING.txt", posting)
-        doc = os.path.join(ROOT, cfg["doc"])
-        if os.path.exists(doc):
-            z.write(doc, "STRATEGI-DAN-SUMBER.md")
+        if full:
+            z.writestr("CARA-POSTING.txt", posting)
+            doc = os.path.join(ROOT, cfg["doc"])
+            if os.path.exists(doc):
+                z.write(doc, "STRATEGI-DAN-SUMBER.md")
 
     mb = os.path.getsize(out_zip) / (1024 * 1024)
     print(f"  {len(slides)} slide + caption -> {os.path.relpath(out_zip, ROOT)}  ({mb:.1f} MB)")
@@ -105,6 +107,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--part", type=int, choices=sorted(PARTS))
     ap.add_argument("--all", action="store_true")
+    ap.add_argument("--full", action="store_true",
+                    help="ikutkan CARA-POSTING.txt + dokumen strategi")
     args = ap.parse_args()
 
     targets = PARTS.items() if args.all else [(args.part, PARTS[args.part])] if args.part else []
@@ -113,7 +117,7 @@ def main():
 
     print("Membuat ZIP per part:")
     for no, cfg in targets:
-        build(no, cfg)
+        build(no, cfg, full=args.full)
 
 
 if __name__ == "__main__":
