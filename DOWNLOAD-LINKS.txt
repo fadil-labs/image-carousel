@@ -1,36 +1,24 @@
-LINK DOWNLOAD — NICE HOME LIVING
-================================
-Repo: https://github.com/fadil-labs/image-carousel (PUBLIC, tidak perlu login)
+UNDUH 1 PART = 1 ZIP  (gambar + caption + hashtag)
+==================================================
+Repo public: tidak perlu login. Buka link, ZIP langsung terunduh.
 
-Cara pakai: buka salah satu link di bawah. Halaman GitHub akan menampilkan
-tombol "Download" di kanan atas file. Klik tombol itu.
+PART 1 — Rumah Kelihatan Mahal (7 gambar)
+https://github.com/fadil-labs/image-carousel/raw/arena/b1e4d3ed-image-carousel/download/NiceHomeLiving-Part1-Rumah-Kelihatan-Mahal.zip
 
-
-PART 1 — Rumah Kelihatan Mahal (7 slide)
-----------------------------------------
-https://github.com/fadil-labs/image-carousel/blob/arena/b1e4d3ed-image-carousel/download/NiceHomeLiving-Part1-Rumah-Kelihatan-Mahal.zip
+PART 2 — 7 Kesalahan Dekorasi (9 gambar)
+https://github.com/fadil-labs/image-carousel/raw/arena/b1e4d3ed-image-carousel/download/NiceHomeLiving-Part2-7-Kesalahan-Dekorasi.zip
 
 
-PART 2 — 7 Kesalahan Dekorasi (9 slide)
----------------------------------------
-https://github.com/fadil-labs/image-carousel/blob/arena/b1e4d3ed-image-carousel/download/NiceHomeLiving-Part2-7-Kesalahan-Dekorasi.zip
+ISI TIAP ZIP
+------------
+slide-01.jpg ... slide-07.jpg   gambar 1080x1440 (4:3), sudah urut posting
+CAPTION.txt                     caption + 5 hashtag, siap copy-paste
 
 
-KHUSUS ANDROID
---------------
-Di aplikasi Chrome Android, centang "Desktop site" dulu. Kalau tidak,
-tombol Download bisa tidak muncul di tampilan mobile GitHub.
-
-
-KALAU MASIH TIDAK BISA
-----------------------
-Buka halaman download (ada 2 tombol besar):
-
-  https://github.com/fadil-labs/image-carousel/tree/arena/b1e4d3ed-image-carousel/download
-
-ATAU ambil per gambar (langsung tersimpan, tanpa halaman perantara):
-
-  https://github.com/fadil-labs/image-carousel/raw/arena/b1e4d3ed-image-carousel/output/slide-01.jpg
-  ... ganti angkanya 01 sampai 07
-  https://github.com/fadil-labs/image-carousel/raw/arena/b1e4d3ed-image-carousel/output/part2/slide-01.jpg
-  ... ganti angkanya 01 sampai 09
+CATATAN
+-------
+- Viewer Arena TIDAK bisa mengunduh ZIP (hanya menampilkan "Binary file").
+  Itu batasan viewer, bukan file-nya rusak.
+- File ZIP tidak bisa dibuka langsung dengan klik; harus diunduh dulu,
+  lalu diekstrak (tap file di HP -> Extract / Unzip).
+- Android: kalau link GitHub tidak jalan, centang "Desktop site" di Chrome.
