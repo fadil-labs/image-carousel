@@ -1,11 +1,12 @@
 # Download
 
-Satu ZIP per part, sudah berisi slide berurutan + caption + panduan upload.
+Satu ZIP + satu PDF per part. PDF untuk buka/unduh cepat,
+ZIP untuk file JPG asli yang dipakai upload ke TikTok.
 
 | Part | File | Isi |
 |---|---|---|
-| 1 | `NiceHomeLiving-Part1-Rumah-Kelihatan-Mahal.zip` | 7 slide |
-| 2 | `NiceHomeLiving-Part2-7-Kesalahan-Dekorasi.zip` | 9 slide |
+| 1 | `NiceHomeLiving-Part1-Rumah-Kelihatan-Mahal.zip` / `.pdf` | 7 slide |
+| 2 | `NiceHomeLiving-Part2-7-Kesalahan-Dekorasi.zip` / `.pdf` | 9 slide |
 
 Buka `index.html` untuk halaman download (atau lihat live preview).
 
