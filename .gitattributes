@@ -1,0 +1,2 @@
+# Arsip hasil packing: jangan difilter/di-normalisasi oleh Git
+*.zip binary
