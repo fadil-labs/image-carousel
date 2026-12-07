@@ -1,24 +1,33 @@
-UNDUH 1 PART = 1 ZIP  (gambar + caption + hashtag)
-==================================================
-Repo public: tidak perlu login. Buka link, ZIP langsung terunduh.
+UNDUH — GOOGLE DRIVE (paling gampang, tidak perlu ekstrak)
+==========================================================
 
-PART 1 — Rumah Kelihatan Mahal (7 gambar)
-https://github.com/fadil-labs/image-carousel/raw/arena/b1e4d3ed-image-carousel/download/NiceHomeLiving-Part1-Rumah-Kelihatan-Mahal.zip
+FOLDER UTAMA
+https://drive.google.com/drive/folders/16eFuUrV_gMzRhvm03ppC3pVubpN0mipn
 
-PART 2 — 7 Kesalahan Dekorasi (9 gambar)
-https://github.com/fadil-labs/image-carousel/raw/arena/b1e4d3ed-image-carousel/download/NiceHomeLiving-Part2-7-Kesalahan-Dekorasi.zip
-
-
-ISI TIAP ZIP
-------------
-slide-01.jpg ... slide-07.jpg   gambar 1080x1440 (4:3), sudah urut posting
-CAPTION.txt                     caption + 5 hashtag, siap copy-paste
+Di dalamnya sudah tersusun:
+  CAPTION Part 1 (Google Docs)   -> bisa dibaca & copy dari HP
+  CAPTION Part 2 (Google Docs)
+  NiceHomeLiving-Part1-...zip    -> 7 gambar + CAPTION.txt
+  NiceHomeLiving-Part2-...zip    -> 9 gambar + CAPTION.txt
+  Part 1 — 7 gambar (slide)/     -> JPG satu per satu
+  Part 2 — 9 gambar (slide)/     -> JPG satu per satu
 
 
-CATATAN
--------
-- Viewer Arena TIDAK bisa mengunduh ZIP (hanya menampilkan "Binary file").
-  Itu batasan viewer, bukan file-nya rusak.
-- File ZIP tidak bisa dibuka langsung dengan klik; harus diunduh dulu,
-  lalu diekstrak (tap file di HP -> Extract / Unzip).
-- Android: kalau link GitHub tidak jalan, centang "Desktop site" di Chrome.
+KALAU TIDAK MAU EXTRACT ZIP — pakai folder gambar
+-------------------------------------------------
+Part 1: https://drive.google.com/drive/folders/1T1xaNTubcwpcTZ3KDrStMLkZAaDMM6ce
+Part 2: https://drive.google.com/drive/folders/17XSRS80LksbMIrQWNCv5gjrrzqA9TCpc
+
+Buka folder -> pilih semua gambar -> Download.
+Gambar langsung siap upload ke TikTok, tanpa unzip.
+
+
+CAPTION (Google Docs)
+---------------------
+Part 1: https://docs.google.com/document/d/1_FVmznbpgJ4sgsLBh-hoUJKP2iLz0QCZZ5kAluAPauQ/edit
+Part 2: https://docs.google.com/document/d/1S4RGZCcb_xrRG3b_pUqvkN_fpV9ZFUQfLzmDz490s4E/edit
+
+
+CADANGAN — GITHUB
+-----------------
+https://github.com/fadil-labs/image-carousel/tree/arena/b1e4d3ed-image-carousel/download
