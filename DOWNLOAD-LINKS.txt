@@ -1,31 +1,41 @@
-UNDUH — GOOGLE DRIVE (paling gampang, tidak perlu ekstrak)
-==========================================================
-
-FOLDER UTAMA
+UNDUH SEMUA PART — GOOGLE DRIVE
+================================
+FOLDER UTAMA (semua sudah tersusun di sini)
 https://drive.google.com/drive/folders/16eFuUrV_gMzRhvm03ppC3pVubpN0mipn
 
-Di dalamnya sudah tersusun:
-  CAPTION Part 1 (Google Docs)   -> bisa dibaca & copy dari HP
-  CAPTION Part 2 (Google Docs)
-  NiceHomeLiving-Part1-...zip    -> 7 gambar + CAPTION.txt
-  NiceHomeLiving-Part2-...zip    -> 9 gambar + CAPTION.txt
-  Part 1 — 7 gambar (slide)/     -> JPG satu per satu
-  Part 2 — 9 gambar (slide)/     -> JPG satu per satu
+
+ISI FOLDER
+----------
+CAPTION Part 1 / 2 / 3        Google Docs -> bisa dibaca & copy dari HP
+
+Part 1 — 7 gambar (slide)/    JPG satu per satu
+Part 2 — 9 gambar (slide)/
+Part 3 — 9 gambar (slide)/
+
+NiceHomeLiving-Part1-Rumah-Kelihatan-Mahal.zip          gambar + CAPTION.txt
+NiceHomeLiving-Part2-7-Kesalahan-Dekorasi.zip
+NiceHomeLiving-Part3-Ruang-Sempit-Terasa-Luas.zip
 
 
-KALAU TIDAK MAU EXTRACT ZIP — pakai folder gambar
--------------------------------------------------
-Part 1: https://drive.google.com/drive/folders/1T1xaNTubcwpcTZ3KDrStMLkZAaDMM6ce
-Part 2: https://drive.google.com/drive/folders/17XSRS80LksbMIrQWNCv5gjrrzqA9TCpc
+LINK LANGSUNG
+-------------
+Folder gambar Part 1
+https://drive.google.com/drive/folders/1T1xaNTubcwpcTZ3KDrStMLkZAaDMM6ce
+Folder gambar Part 2
+https://drive.google.com/drive/folders/17XSRS80LksbMIrQWNCv5gjrrzqA9TCpc
+Folder gambar Part 3
+https://drive.google.com/drive/folders/158u0A8aZmKFyPGEwv060sBM_V-YfBe0h
 
-Buka folder -> pilih semua gambar -> Download.
-Gambar langsung siap upload ke TikTok, tanpa unzip.
+Caption Part 1
+https://docs.google.com/document/d/1_FVmznbpgJ4sgsLBh-hoUJKP2iLz0QCZZ5kAluAPauQ/edit
+Caption Part 2
+https://docs.google.com/document/d/1S4RGZCcb_xrRG3b_pUqvkN_fpV9ZFUQfLzmDz490s4E/edit
+Caption Part 3
+https://docs.google.com/document/d/1ZonYpEAMtxgiedzcCzQvKdjOLBbGNys-KoQGf1Na4uQ/edit
 
 
-CAPTION (Google Docs)
----------------------
-Part 1: https://docs.google.com/document/d/1_FVmznbpgJ4sgsLBh-hoUJKP2iLz0QCZZ5kAluAPauQ/edit
-Part 2: https://docs.google.com/document/d/1S4RGZCcb_xrRG3b_pUqvkN_fpV9ZFUQfLzmDz490s4E/edit
+SARAN: pakai folder gambar, tidak perlu extract ZIP.
+Buka folder -> pilih semua -> Download -> langsung siap upload ke TikTok.
 
 
 CADANGAN — GITHUB

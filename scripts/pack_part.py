@@ -29,6 +29,14 @@ PARTS = {
         "zip": "download/NiceHomeLiving-Part1-Rumah-Kelihatan-Mahal.zip",
         "doc": "NICE-HOME-LIVING-CAROUSEL.md",
     },
+    3: {
+        "name": "Part3-Ruang-Sempit-Terasa-Luas",
+        "dir": "output/part3",
+        "pattern": "slide-*.jpg",
+        "caption": "PART3-RUANG-SEMPIT.md",
+        "zip": "download/NiceHomeLiving-Part3-Ruang-Sempit-Terasa-Luas.zip",
+        "doc": "PART3-RUANG-SEMPIT.md",
+    },
     2: {
         "name": "Part2-7-Kesalahan-Dekorasi",
         "dir": "output/part2",

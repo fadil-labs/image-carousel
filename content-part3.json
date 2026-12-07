@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "topic": "7 trik ruang sempit terasa luas tanpa bongkar dinding",
+    "canvas": [1080, 1440],
+    "out_dir": "output/part3",
+    "palette": {
+      "cream": "#F7F1E8",
+      "gold": "#E3B075",
+      "ink": "#17120E"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "assets/photos/p3/01-hook.jpg",
+      "kicker": "PART 3 · RUANG SEMPIT",
+      "headline": ["RUANG SEMPIT", "TERASA LUAS"],
+      "highlight": "tanpa bongkar dinding",
+      "footer": "7 trik desainer di slide berikutnya",
+      "numeral": ""
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p3/02-cermin.jpg",
+      "numeral": "01",
+      "kicker": "CERMIN",
+      "headline": ["Satu cermin", "besar, bukan", "banyak kecil"],
+      "body": "Cermin kecil yang banyak justru memecah pandangan. Pakai satu cermin besar tanpa bingkai tebal, minimal 2/3 lebar furnitur di bawahnya, dan hadapkan ke jendela.",
+      "note": "Cermin = jendela kedua, gratis cahaya"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p3/03-kaki.jpg",
+      "numeral": "02",
+      "kicker": "KAKI FURNITUR",
+      "headline": ["Furnitur tanpa", "kaki bikin sesak"],
+      "body": "Kalau lantai di bawah furnitur tetap kelihatan, mata membaca ada ruang kosong. Furnitur berkaki ramping 15-20 cm lebih ringan daripada lemari menempel lantai.",
+      "note": "Lantai yang kelihatan itu ruang yang terasa"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p3/04-besar.jpg",
+      "focus": 0.62,
+      "numeral": "03",
+      "kicker": "SKALA",
+      "headline": ["Beli furnitur", "kecil-kecil", "malah bikin sempit"],
+      "body": "Tiga kursi kecil berdesakan lebih terasa sesak daripada satu sofa yang pas. Lebih sedikit tapi proporsional selalu terbaca lebih lapang.",
+      "note": "Sedikit tapi pas, bukan banyak tapi mungil"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p3/05-plafon.jpg",
+      "focus": 0.5,
+      "numeral": "04",
+      "kicker": "PLAFON",
+      "headline": ["Cat plafon", "senada dinding"],
+      "body": "Garis batas dinding-plafon yang kontras bikin ruang terasa dipotong. Satu warna untuk dinding dan plafon menghapus garis itu, ruang terasa lebih tinggi.",
+      "note": "Hilangkan garis, hilangkan batas"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p3/06-lemari.jpg",
+      "numeral": "05",
+      "kicker": "PENYIMPANAN",
+      "headline": ["Lemari tinggi", "ramping, bukan", "lebar melebar"],
+      "body": "Lemari 2 meter ke atas memakai sedikit lantai tapi menampung banyak. Lemari lebar justru memakan jalur jalan dan bikin ruangan terasa penuh.",
+      "note": "Manfaatkan dinding, bukan lantai"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p3/07-jalur.jpg",
+      "numeral": "06",
+      "kicker": "JALUR JALAN",
+      "headline": ["Kalau harus", "minggir buat lewat,", "tata letaknya salah"],
+      "body": "Sisakan minimal 75-90 cm di jalur utama, diukur di titik tersempit. Jalur sempit memaksa orang menyerong dan itu yang bikin ruangan terasa sesak.",
+      "note": "Ukur di titik tersempit, bukan rata-rata"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p3/08-multifungsi.jpg",
+      "numeral": "07",
+      "kicker": "MULTIFUNGSI",
+      "headline": ["Satu barang,", "dua fungsi"],
+      "body": "Kasur berlaci, meja lipat, atau bangku yang bisa jadi meja. Setiap barang multifungsi menghapus satu lemari baru dari daftar belanja.",
+      "note": "Tambah fungsi, jangan tambah barang"
+    },
+    {
+      "type": "cta",
+      "photo": "assets/photos/p3/09-cta.jpg",
+      "numeral": "",
+      "kicker": "SIMPAN DULU",
+      "headline": ["Ukur dulu,", "belanja kemudian"],
+      "body": "Catat lebar dinding, tinggi plafon, posisi jendela dan pintu. Baru cari furnitur yang pas.",
+      "footer": "Follow buat part berikutnya",
+      "note": ""
+    }
+  ]
+}
