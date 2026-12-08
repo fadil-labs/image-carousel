@@ -215,7 +215,9 @@ def slide_point(data, meta, index, total):
 
     # --- note pill (measure first, reserve its space) ---
     note = data.get("note", "")
-    f_note = font("md", 26)
+    # big_note: nominal rupiah ditampilkan lebih besar supaya kebaca di layar HP
+    big = bool(data.get("big_note")) and len(note) <= 14
+    f_note = font("xb", 48) if big else font("md", 26)
     pill_h = 0
     if note:
         _, nt, _, nb = d.textbbox((0, 0), note, font=f_note)
@@ -294,8 +296,9 @@ def slide_point(data, meta, index, total):
     if note:
         box = rounded_pill(d, (MARGIN, pill_top), note, f_note,
                            cream + (255,), (26, 20, 15, 240), pad_l=58)
-        d.ellipse([box[0] + 24, (box[1] + box[3]) // 2 - 5,
-                   box[0] + 34, (box[1] + box[3]) // 2 + 5], fill=gold)
+        dot_r = 8 if big else 5
+        cy = (box[1] + box[3]) // 2
+        d.ellipse([box[0] + 26, cy - dot_r, box[0] + 26 + dot_r * 2, cy + dot_r], fill=gold)
     return canvas
 
 

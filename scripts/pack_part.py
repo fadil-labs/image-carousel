@@ -29,6 +29,14 @@ PARTS = {
         "zip": "download/NiceHomeLiving-Part1-Rumah-Kelihatan-Mahal.zip",
         "doc": "NICE-HOME-LIVING-CAROUSEL.md",
     },
+    6: {
+        "name": "Part6-Kamar-3x3-Rp300Rb",
+        "dir": "output/part6",
+        "pattern": "slide-*.jpg",
+        "caption": "PART6-KAMAR-3X3-RP300RB.md",
+        "zip": "download/NiceHomeLiving-Part6-Kamar-3x3-Rp300Rb.zip",
+        "doc": "PART6-KAMAR-3X3-RP300RB.md",
+    },
     5: {
         "name": "Part5-Barang-Nggak-Worth-It",
         "dir": "output/part5",
