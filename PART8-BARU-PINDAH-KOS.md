@@ -96,7 +96,7 @@ Belanja setelah tahu kebutuhan itu selalu lebih murah daripada belanja karena ta
 ---
 
 ## 4. Catatan produksi
-- **Slide 06 masih perlu foto pengganti.** Versi saat ini hanya menampilkan gagang sapu dan pel karena crop vertikal memotong alat-alatnya. Perlu regenerate dengan komposisi subjek di tengah frame.
+- **Slide 06 sudah diperbaiki.** Dua percobaan pertama gagal karena generator menaruh alat kebersihan di lantai — area yang tertutup panel teks. Solusinya: subjek dinaikkan ke atas kursi (ember caddy berisi pembersih, sikat, spons, lap), sehingga seluruh alat berada di area foto yang terlihat.
 - Slide 02 sudah diperbaiki: foto ulang dengan aksi menggosok lantai di tengah frame, sehingga subjeknya terlihat di area foto.
 
 ## 5. Status seri
@@ -109,4 +109,4 @@ Belanja setelah tahu kebutuhan itu selalu lebih murah daripada belanja karena ta
 | 5 | 7 barang dekorasi nggak worth it | ✅ |
 | 6 | Kamar 3x3 jadi estetik Rp300 ribu | ✅ |
 | 7 | Lampu plafon bukan jawaban | ✅ |
-| 8 | Baru pindah kos: urutan belanja | 🚧 1 foto menyusul |
+| 8 | Baru pindah kos: urutan belanja | ✅ |
