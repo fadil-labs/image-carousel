@@ -29,6 +29,14 @@ PARTS = {
         "zip": "download/NiceHomeLiving-Part1-Rumah-Kelihatan-Mahal.zip",
         "doc": "NICE-HOME-LIVING-CAROUSEL.md",
     },
+    8: {
+        "name": "Part8-Baru-Pindah-Kos",
+        "dir": "output/part8",
+        "pattern": "slide-*.jpg",
+        "caption": "PART8-BARU-PINDAH-KOS.md",
+        "zip": "download/NiceHomeLiving-Part8-Baru-Pindah-Kos.zip",
+        "doc": "PART8-BARU-PINDAH-KOS.md",
+    },
     7: {
         "name": "Part7-Pencahayaan-Berlapis",
         "dir": "output/part7",

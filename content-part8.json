@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "topic": "baru pindah kos: urutan belanja yang benar",
+    "canvas": [1080, 1440],
+    "out_dir": "output/part8",
+    "palette": {
+      "cream": "#F7F1E8",
+      "gold": "#E3B075",
+      "ink": "#17120E"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "assets/photos/p8/01-hook.jpg",
+      "kicker": "PART 8 · BARU PINDAH",
+      "headline": ["BARU PINDAH KOS?", "JANGAN BELI", "DEKORASI DULU"],
+      "highlight": "urutan belanjanya salah dari awal",
+      "footer": "Lihat urutannya di slide berikutnya",
+      "numeral": ""
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p8/02-bersih.jpg",
+      "numeral": "01",
+      "kicker": "URUTAN 1",
+      "headline": ["Bersihkan dulu,", "belanja", "belakangan"],
+      "body": "Kamar yang terlihat bersih saat pertama dilihat belum tentu bebas debu. Sapu, lap, dan buang sampahnya sebelum satu barang pun ditata.",
+      "note": "Bersih dulu, baru cantik"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p8/03-fasilitas.jpg",
+      "numeral": "02",
+      "kicker": "URUTAN 2",
+      "headline": ["Cek fasilitas kos", "sebelum checkout", "apa pun"],
+      "body": "Sudah ada kasur? Lemari? Dapur bersama? Mesin cuci? Barang yang sudah disediakan pemilik kos adalah uang yang tidak perlu kamu keluarkan.",
+      "note": "Jangan beli dua kali"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p8/04-tidur.jpg",
+      "numeral": "03",
+      "kicker": "URUTAN 3",
+      "headline": ["Tidur dan mandi", "dulu, baru", "yang lain"],
+      "body": "Kasur, bantal, selimut, sprei, dan handuk. Kalau mampu, punya dua set sprei supaya bisa diganti saat satu sedang dicuci.",
+      "note": "Kebutuhan hari pertama"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p8/05-colokan.jpg",
+      "numeral": "04",
+      "kicker": "URUTAN 4",
+      "headline": ["Colokan tambahan:", "yang paling", "sering terlupa"],
+      "body": "Kamar kos biasanya minim stop kontak, dan itu baru terasa saat HP, laptop, dan lampu harus berebut satu lubang. Satu power strip menyelesaikan banyak hal.",
+      "note": "Barang kecil, dampak besar"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p8/06-kebersihan.jpg",
+      "numeral": "05",
+      "kicker": "URUTAN 5",
+      "headline": ["Alat kebersihan", "sebelum", "rak dan karpet"],
+      "body": "Sapu, pengki, kain lap, tempat sampah. Ini yang membuat kamar bisa dirawat. Tanpa ini, semua dekorasi cuma menumpuk debu lebih cepat.",
+      "note": "Rawat dulu, hias kemudian"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p8/07-tunda.jpg",
+      "numeral": "06",
+      "kicker": "URUTAN 6",
+      "headline": ["Rak, karpet,", "dekorasi:", "boleh menyusul"],
+      "body": "Barang-barang ini tidak dibutuhkan di hari pertama. Tunggu satu-dua bulan sampai kamu tahu rutinitas dan tahu apa yang benar-benar kurang.",
+      "note": "Tunda, bukan batalkan"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p8/08-cadangan.jpg",
+      "numeral": "07",
+      "kicker": "URUTAN 7",
+      "headline": ["Sisakan dana", "cadangan,", "jangan habis"],
+      "body": "Selalu ada pengeluaran dadakan di minggu pertama: galon, gas, bensin, atau sesuatu yang ternyata rusak. Jangan kejebak FOMO perabot estetik.",
+      "note": "Selalu ada yang terlewat"
+    },
+    {
+      "type": "cta",
+      "photo": "assets/photos/p8/09-cta.jpg",
+      "numeral": "",
+      "kicker": "CARA PAKAINYA",
+      "headline": ["Bagi jadi", "tiga: sudah punya,", "beli sekarang, nanti"],
+      "body": "Tulis tiga kolom sebelum belanja. Yang masuk kolom ketiga jangan dibeli minggu ini, sekencang apa pun keinginannya.",
+      "footer": "Simpan checklist-nya",
+      "note": ""
+    }
+  ]
+}
