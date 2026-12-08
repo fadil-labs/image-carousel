@@ -71,3 +71,10 @@ Folder gambar  https://drive.google.com/drive/folders/1cWRnMYZTIU6waeHldYd6ljMJd
 Caption         https://docs.google.com/document/d/11zyp0i4BGQOnNuYU2iT7_5cseFYlWRaAGBMKvLzl_i0/edit
 
 STATUS SERI: 6 PART SELESAI
+
+LINK PART 7 (BARU)
+------------------
+Folder gambar  https://drive.google.com/drive/folders/1fd8VCiNIxtlTIoqtHbhoDj5qB_lua9Lv
+ZIP            https://drive.google.com/file/d/1dXUWeAfGUh02jWDkdI6BJlQm3B8xbsY2/view
+Caption         https://docs.google.com/document/d/1drjkItkxrhNj-4n9NJ_-3P2iYjmO7_bmR34inwjFv68/edit
+CATATAN: 9 file JPG di folder Part 7 diupload ulang terpisah (kena rate limit).

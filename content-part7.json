@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "topic": "pencahayaan berlapis bikin rumah terasa mahal",
+    "canvas": [1080, 1440],
+    "out_dir": "output/part7",
+    "palette": {
+      "cream": "#F7F1E8",
+      "gold": "#E3B075",
+      "ink": "#17120E"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "assets/photos/p7/01-hook.jpg",
+      "kicker": "PART 7 · CAHAYA & SUASANA",
+      "headline": ["LAMPU PLAFON", "BUKAN JAWABAN", "BUAT SEMUA HAL"],
+      "highlight": "3 lapis cahaya, bukan 1",
+      "footer": "Lihat lapisannya di slide berikutnya",
+      "numeral": ""
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p7/02-masalah.jpg",
+      "numeral": "01",
+      "kicker": "MASALAHNYA",
+      "headline": ["Satu lampu plafon", "bikin ruangan", "terasa datar"],
+      "body": "Satu sumber terang di tengah ruangan menghapus bayangan. Tanpa bayangan, ruangan kehilangan kedalaman, dan malam hari terasa seperti kantor.",
+      "note": "Terang bukan berarti nyaman"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p7/03-ambient.jpg",
+      "numeral": "02",
+      "kicker": "LAPIS 1 · AMBIENT",
+      "headline": ["Cahaya dasar:", "cukup untuk", "berjalan"],
+      "body": "Lapis paling bawah, tugasnya cuma membuat ruangan bisa dipakai. Contoh: lampu plafon yang diredupkan, atau lampu lantai yang diarahkan ke langit-langit.",
+      "note": "Sekitar 800 lumen"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p7/04-task.jpg",
+      "numeral": "03",
+      "kicker": "LAPIS 2 · TASK",
+      "headline": ["Cahaya kerja:", "3x lebih terang", "di satu titik"],
+      "body": "Fokus ke tempat tangan bekerja: meja belajar, sisi kasur, kursi baca. Tinggi lampu duduk sekitar 40-42 inci dari lantai, di bawah garis pandang.",
+      "note": "Terang, tapi sempit"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p7/05-aksen.jpg",
+      "numeral": "04",
+      "kicker": "LAPIS 3 · AKSEN",
+      "headline": ["Cahaya aksen:", "paling redup,", "paling berperan"],
+      "body": "Bukan untuk melakukan apa pun. Tugasnya memberi mata tempat beristirahat. Strip LED di belakang rak, lampu kecil di sudut, sorot ke tanaman.",
+      "note": "Di bawah 200 lumen"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p7/06-kelvin.jpg",
+      "numeral": "05",
+      "kicker": "SUHU WARNA",
+      "headline": ["Jangan campur", "2700K dengan", "4000K"],
+      "body": "Campuran suhu warna terasa salah meski orang tidak tahu kenapa. Batasi maksimal dua suhu per ruangan, dan keduanya di rentang hangat 2700-3000K.",
+      "note": "Satu ruangan, satu keluarga warna"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p7/07-cri.jpg",
+      "numeral": "06",
+      "kicker": "CRI",
+      "headline": ["Cek CRI,", "bukan cuma", "watt"],
+      "body": "Lampu murah sering CRI di bawah 80, dan itu yang bikin warna kulit terlihat pucat serta kamar terasa 'off' di foto. Cari CRI 90 ke atas.",
+      "note": "CRI 90+ untuk ruang tinggal"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p7/08-dimmer.jpg",
+      "numeral": "07",
+      "kicker": "KONTROL",
+      "headline": ["Tanpa dimmer,", "tiga lapis cuma", "tiga saklar"],
+      "body": "Cahaya berlapis tanpa peredup hanya berarti tiga tingkat kecerahan yang semuanya mentok terang. Satu dimmer colok mulai puluhan ribu sudah cukup.",
+      "note": "Tiap lapis, saklar sendiri"
+    },
+    {
+      "type": "cta",
+      "photo": "assets/photos/p7/09-cta.jpg",
+      "numeral": "",
+      "kicker": "COBA MALAM INI",
+      "headline": ["Matikan lampu", "plafon, nyalakan", "dua lampu kecil"],
+      "body": "Rasakan bedanya sebelum beli apa pun. Kalau ruangan langsung terasa lebih tenang, berarti masalahnya bukan kurang terang, tapi kurang lapis.",
+      "footer": "Simpan buat referensi",
+      "note": ""
+    }
+  ]
+}

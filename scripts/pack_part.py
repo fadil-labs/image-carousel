@@ -29,6 +29,14 @@ PARTS = {
         "zip": "download/NiceHomeLiving-Part1-Rumah-Kelihatan-Mahal.zip",
         "doc": "NICE-HOME-LIVING-CAROUSEL.md",
     },
+    7: {
+        "name": "Part7-Pencahayaan-Berlapis",
+        "dir": "output/part7",
+        "pattern": "slide-*.jpg",
+        "caption": "PART7-PENCAHAYAAN-BERLAPIS.md",
+        "zip": "download/NiceHomeLiving-Part7-Pencahayaan-Berlapis.zip",
+        "doc": "PART7-PENCAHAYAAN-BERLAPIS.md",
+    },
     6: {
         "name": "Part6-Kamar-3x3-Rp300Rb",
         "dir": "output/part6",
