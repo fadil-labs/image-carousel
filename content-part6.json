@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "topic": "kamar 3x3 jadi estetik dengan Rp300 ribu",
+    "canvas": [1080, 1440],
+    "out_dir": "output/part6",
+    "palette": {
+      "cream": "#F7F1E8",
+      "gold": "#E3B075",
+      "ink": "#17120E"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "assets/photos/p6/01-hook.jpg",
+      "kicker": "PART 6 · RINCIAN BELANJA",
+      "headline": ["KAMAR 3x3", "JADI ESTETIK", "Rp300 RIBU"],
+      "highlight": "rincian sampai ke rupiah",
+      "footer": "Cek alokasinya di slide berikutnya",
+      "numeral": ""
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p6/02-sprei.jpg",
+      "numeral": "01",
+      "kicker": "SPREI",
+      "headline": ["Sprei polos", "netral"],
+      "body": "Mulai dari sini karena kasur menutupi bidang terbesar di kamar 3x3. Warna ramai bikin ruangan terasa penuh. Pilih polos krem, abu muda, atau putih.",
+      "note": "Rp80.000",
+      "big_note": true
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p6/03-lampu.jpg",
+      "numeral": "02",
+      "kicker": "LAMPU",
+      "headline": ["Satu lampu", "warm white"],
+      "body": "Lampu plafon kos biasanya putih kebiruan. Cukup tambah satu lampu hangat di dekat kasur atau meja, dan kamar langsung terasa lebih nyaman.",
+      "note": "Rp30.000",
+      "big_note": true
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p6/04-foto.jpg",
+      "numeral": "03",
+      "kicker": "DINDING",
+      "headline": ["Cetak foto", "sendiri"],
+      "body": "Cetak beberapa foto atau poster di tempat printing sekitar Rp3.000 per lembar. Tempel dengan perekat dinding atau jepit di tali rami.",
+      "note": "Rp35.000",
+      "big_note": true
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p6/05-rak.jpg",
+      "numeral": "04",
+      "kicker": "RAK",
+      "headline": ["Rak tempel", "vertikal"],
+      "body": "Satu rak tempel saja cukup untuk buku, parfum, dan barang kecil. Kamar 3x3 harus naik ke dinding, bukan melebar ke lantai.",
+      "note": "Rp43.000",
+      "big_note": true
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p6/06-tanaman.jpg",
+      "numeral": "05",
+      "kicker": "HIJAU",
+      "headline": ["Dua tanaman", "kecil"],
+      "body": "Lidah mertua atau sirih gading sudah cukup. Taruh satu di rak, satu di meja. Hijau bikin kamar terasa segar tanpa biaya besar.",
+      "note": "Rp47.000",
+      "big_note": true
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p6/07-kotak.jpg",
+      "numeral": "06",
+      "kicker": "RAPI",
+      "headline": ["Kotak", "penyimpanan"],
+      "body": "Masukkan barang kecil per kelompok: kabel, obat, aksesori. Ini yang paling murah tapi paling besar pengaruhnya bikin kamar kelihatan rapi.",
+      "note": "Rp45.000",
+      "big_note": true
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p6/08-cadangan.jpg",
+      "numeral": "07",
+      "kicker": "SISA",
+      "headline": ["Sisakan", "dana cadangan"],
+      "body": "Jangan dihabiskan semua. Selalu ada kebutuhan yang baru terasa setelah belanja: keset, sarung bantal, atau isi bensin buat ke toko.",
+      "note": "Rp20.000",
+      "big_note": true
+    },
+    {
+      "type": "cta",
+      "photo": "assets/photos/p6/09-cta.jpg",
+      "numeral": "",
+      "kicker": "TOTAL",
+      "headline": ["Rp300.000", "pas, tanpa", "kebablasan"],
+      "body": "Harga bisa berbeda tergantung toko dan promo. Selalu urutkan dari yang paling terlihat dulu: sprei, lampu, dinding.",
+      "footer": "Simpan rinciannya",
+      "note": ""
+    }
+  ]
+}

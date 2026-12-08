@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "topic": "7 barang dekorasi yang nggak worth it dibeli",
+    "canvas": [1080, 1440],
+    "out_dir": "output/part5",
+    "palette": {
+      "cream": "#F7F1E8",
+      "gold": "#E3B075",
+      "ink": "#17120E"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "assets/photos/p5/01-hook.jpg",
+      "kicker": "PART 5 · SEBELUM CHECKOUT",
+      "headline": ["7 BARANG", "DEKORASI YANG", "NGGAK WORTH IT"],
+      "highlight": "mahal di awal, mahal lagi nanti",
+      "footer": "Cek daftarnya di slide berikutnya",
+      "numeral": ""
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p5/02-particleboard.jpg",
+      "numeral": "01",
+      "kicker": "PARTICLEBOARD",
+      "headline": ["Lemari particleboard", "murah di awal,", "rusak 1-2 tahun"],
+      "body": "Sifatnya menggelembung kalau kena air, dan nggak bisa diservis. Setelah rusak, uangnya hangus dan harus beli lagi. Kayu solid atau metal lebih awet.",
+      "note": "Beli sekali, bukan beli tiap tahun"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p5/03-set.jpg",
+      "numeral": "02",
+      "kicker": "SATU SET",
+      "headline": ["Beli furnitur", "satu set seragam"],
+      "body": "Sofa, kursi, dan meja dari koleksi yang sama bikin ruangan terasa seperti showroom toko. Campur bahan dan gaya supaya terlihat dikumpulkan, bukan diborong.",
+      "note": "Showroom vs rumah, bedanya di campuran"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p5/04-foto.jpg",
+      "numeral": "03",
+      "kicker": "BAGUS DI FOTO",
+      "headline": ["Bagus di feed,", "nggak enak dipakai"],
+      "body": "Kursi bentuknya menarik tapi nggak nyaman diduduki lama. Kalau barangnya cuma bagus untuk difoto, ujung-ujungnya cuma jadi tempat menumpuk baju.",
+      "note": "Rumah buat ditinggali, bukan difoto"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p5/05-gallery.jpg",
+      "numeral": "04",
+      "kicker": "GALLERY WALL",
+      "headline": ["Gallery wall", "tanpa rencana"],
+      "body": "Beli bingkai satu-satu tanpa ukuran dan jarak yang jelas, hasilnya jadi ramai dan berat. Rencanakan dulu polanya di lantai sebelum dipasang.",
+      "note": "Rencanakan di lantai, baru di dinding"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p5/06-tema.jpg",
+      "numeral": "05",
+      "kicker": "TEMA",
+      "headline": ["Dekorasi satu tema", "yang terlalu harfiah"],
+      "body": "Rumah tema nautical atau farmhouse lengkap dengan propertinya cepat terasa seperti set film. Dua tahun lagi mau ganti, dan semuanya harus diganti.",
+      "note": "Ambil inspirasinya, bukan seluruh setnya"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p5/07-cat.jpg",
+      "numeral": "06",
+      "kicker": "CAT",
+      "headline": ["Cat warna", "yang lagi tren"],
+      "body": "Warna yang sedang viral tahun ini biasanya terasa jadul dua tahun lagi. Untuk dinding besar, pilih netral. Warna tren cukup di aksen yang gampang diganti.",
+      "note": "Tren di aksen, netral di dinding"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p5/08-thrift.jpg",
+      "numeral": "07",
+      "kicker": "THRIFT",
+      "headline": ["Barang thrift", "yang butuh", "restorasi mahal"],
+      "body": "Kursi kain lama murah, tapi biaya bersih dan perbaiki bisa lebih besar dari harga beli barunya. Hitung totalnya dulu, bukan cuma harga di label.",
+      "note": "Harga di label belum harga akhir"
+    },
+    {
+      "type": "cta",
+      "photo": "assets/photos/p5/09-cta.jpg",
+      "numeral": "",
+      "kicker": "SIMPAN DULU",
+      "headline": ["Tanya dulu:", "5 tahun lagi", "masih suka?"],
+      "body": "Kalau jawabannya ragu, itu tanda barangnya cuma ikut tren. Tunggu seminggu sebelum checkout.",
+      "footer": "Follow buat part berikutnya",
+      "note": ""
+    }
+  ]
+}
