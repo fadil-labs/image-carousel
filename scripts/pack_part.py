@@ -29,6 +29,14 @@ PARTS = {
         "zip": "download/NiceHomeLiving-Part1-Rumah-Kelihatan-Mahal.zip",
         "doc": "NICE-HOME-LIVING-CAROUSEL.md",
     },
+    4: {
+        "name": "Part4-Kamar-Kos-Tanpa-Bor",
+        "dir": "output/part4",
+        "pattern": "slide-*.jpg",
+        "caption": "PART4-KAMAR-KOS.md",
+        "zip": "download/NiceHomeLiving-Part4-Kamar-Kos-Tanpa-Bor.zip",
+        "doc": "PART4-KAMAR-KOS.md",
+    },
     3: {
         "name": "Part3-Ruang-Sempit-Terasa-Luas",
         "dir": "output/part3",

@@ -8,6 +8,7 @@ ZIP untuk file JPG asli yang dipakai upload ke TikTok.
 | 1 | `NiceHomeLiving-Part1-Rumah-Kelihatan-Mahal.zip` / `.pdf` | 7 slide |
 | 2 | `NiceHomeLiving-Part2-7-Kesalahan-Dekorasi.zip` / `.pdf` | 9 slide |
 | 3 | `NiceHomeLiving-Part3-Ruang-Sempit-Terasa-Luas.zip` / `.pdf` | 9 slide |
+| 4 | `NiceHomeLiving-Part4-Kamar-Kos-Tanpa-Bor.zip` / `.pdf` | 9 slide |
 
 Buka `index.html` untuk halaman download (atau lihat live preview).
 

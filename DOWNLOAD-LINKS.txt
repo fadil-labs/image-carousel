@@ -1,41 +1,49 @@
 UNDUH SEMUA PART — GOOGLE DRIVE
 ================================
-FOLDER UTAMA (semua sudah tersusun di sini)
+FOLDER UTAMA (semua tersusun di sini)
 https://drive.google.com/drive/folders/16eFuUrV_gMzRhvm03ppC3pVubpN0mipn
 
 
 ISI FOLDER
 ----------
-CAPTION Part 1 / 2 / 3        Google Docs -> bisa dibaca & copy dari HP
+CAPTION Part 1 / 2 / 3 / 4            Google Docs -> copy langsung dari HP
 
-Part 1 — 7 gambar (slide)/    JPG satu per satu
+Part 1 — 7 gambar (slide)/            JPG satu per satu
 Part 2 — 9 gambar (slide)/
 Part 3 — 9 gambar (slide)/
+Part 4 — 9 gambar (slide)/
 
 NiceHomeLiving-Part1-Rumah-Kelihatan-Mahal.zip          gambar + CAPTION.txt
 NiceHomeLiving-Part2-7-Kesalahan-Dekorasi.zip
 NiceHomeLiving-Part3-Ruang-Sempit-Terasa-Luas.zip
+NiceHomeLiving-Part4-Kamar-Kos-Tanpa-Bor.zip
 
 
-LINK LANGSUNG
--------------
-Folder gambar Part 1
-https://drive.google.com/drive/folders/1T1xaNTubcwpcTZ3KDrStMLkZAaDMM6ce
-Folder gambar Part 2
-https://drive.google.com/drive/folders/17XSRS80LksbMIrQWNCv5gjrrzqA9TCpc
-Folder gambar Part 3
-https://drive.google.com/drive/folders/158u0A8aZmKFyPGEwv060sBM_V-YfBe0h
+LINK FOLDER GAMBAR
+------------------
+Part 1  https://drive.google.com/drive/folders/1T1xaNTubcwpcTZ3KDrStMLkZAaDMM6ce
+Part 2  https://drive.google.com/drive/folders/17XSRS80LksbMIrQWNCv5gjrrzqA9TCpc
+Part 3  https://drive.google.com/drive/folders/158u0A8aZmKFyPGEwv060sBM_V-YfBe0h
+Part 4  https://drive.google.com/drive/folders/114y2Gee84QSpXj_pUsDrXbnWE08hl-Ed
 
-Caption Part 1
-https://docs.google.com/document/d/1_FVmznbpgJ4sgsLBh-hoUJKP2iLz0QCZZ5kAluAPauQ/edit
-Caption Part 2
-https://docs.google.com/document/d/1S4RGZCcb_xrRG3b_pUqvkN_fpV9ZFUQfLzmDz490s4E/edit
-Caption Part 3
-https://docs.google.com/document/d/1ZonYpEAMtxgiedzcCzQvKdjOLBbGNys-KoQGf1Na4uQ/edit
+
+LINK CAPTION (Google Docs)
+--------------------------
+Part 1  https://docs.google.com/document/d/1_FVmznbpgJ4sgsLBh-hoUJKP2iLz0QCZZ5kAluAPauQ/edit
+Part 2  https://docs.google.com/document/d/1S4RGZCcb_xrRG3b_pUqvkN_fpV9ZFUQfLzmDz490s4E/edit
+Part 3  https://docs.google.com/document/d/1ZonYpEAMtxgiedzcCzQvKdjOLBbGNys-KoQGf1Na4uQ/edit
+Part 4  https://docs.google.com/document/d/1vyN0OTfHl6rG2nvkcOzUdXOXQpXV0O8m2AT8z2QgvA4/edit
 
 
 SARAN: pakai folder gambar, tidak perlu extract ZIP.
-Buka folder -> pilih semua -> Download -> langsung siap upload ke TikTok.
+Buka folder -> pilih semua -> Download -> siap upload ke TikTok.
+
+
+URUTAN POSTING YANG DISARANKAN
+------------------------------
+Part 1 -> Part 2 -> Part 3 -> Part 4
+Jeda 2-3 hari antar part. Hashtag #NiceHomeLiving tetap sama di semua part
+supaya penonton bisa maraton.
 
 
 CADANGAN — GITHUB

@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "topic": "7 trik kamar kos estetik tanpa bor dan paku",
+    "canvas": [1080, 1440],
+    "out_dir": "output/part4",
+    "palette": {
+      "cream": "#F7F1E8",
+      "gold": "#E3B075",
+      "ink": "#17120E"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "photo": "assets/photos/p4/01-hook.jpg",
+      "kicker": "PART 4 · KAMAR KOS & KONTRAKAN",
+      "headline": ["KAMAR KOS", "ESTETIK TANPA", "BOR & PAKU"],
+      "highlight": "deposit tetap aman",
+      "footer": "7 trik di slide berikutnya",
+      "numeral": ""
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p4/02-beban.jpg",
+      "numeral": "01",
+      "kicker": "BATAS BEBAN",
+      "headline": ["Command strip", "ada batas", "bebannya"],
+      "body": "Bukan semua barang boleh ditempel. Large picture strip hanya kuat 4 pon per set, heavy duty sampai 16 pon. Bingkai foto boleh, cermin berat jangan.",
+      "note": "Cek kemasannya, jangan kira-kira"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p4/03-lepas.jpg",
+      "numeral": "02",
+      "kicker": "CARA LEPAS",
+      "headline": ["Ditarik ke bawah,", "bukan ke luar"],
+      "body": "Ini yang bikin cat rusak dan deposit terpotong. Tarik tab pelan-pelan sejajar dinding. Kalau seret, hangatkan dulu pakai hair dryer.",
+      "note": "Satu gerakan salah = satu biaya cat"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p4/04-tension.jpg",
+      "numeral": "03",
+      "kicker": "TIANG JEPIT",
+      "headline": ["Tension rod:", "nol lubang,", "mulai 15 ribu"],
+      "body": "Dijepitkan antar dua dinding atau kusen, tanpa sekrup dan perekat. Pakai untuk gorden, sekat ruangan, sampai gantungan di sudut.",
+      "note": "Bisa dicopot dan dibawa pindah"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p4/05-gorden.jpg",
+      "numeral": "04",
+      "kicker": "GORDEN",
+      "headline": ["Pasang lebih", "tinggi dari kusen"],
+      "body": "Di dalam kusen pakai tiang jepit, posisikan lebih tinggi dari bingkai jendela. Beli vitrase 1,5-2 kali lebar jendela supaya jatuhnya tidak kusut.",
+      "note": "Jendela terasa lebih tinggi, tanpa bor"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p4/06-lampu.jpg",
+      "numeral": "05",
+      "kicker": "LAMPU",
+      "headline": ["Jangan ganti", "lampu plafon", "kos"],
+      "body": "Cukup tambah lampu meja atau lampu colok warm white. Lampu plafon putih dingin yang bikin kamar terasa seperti kantor tidak perlu disentuh.",
+      "note": "Tambah lapisan, bukan bongkar instalasi"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p4/07-rak.jpg",
+      "numeral": "06",
+      "kicker": "RAK",
+      "headline": ["Rak lantai", "tinggi ramping,", "bukan rak dinding"],
+      "body": "Standing rack 80 ribu sampai 300 ribu, berdiri sendiri tanpa bor. Pilih yang tinggi dan sempit, bukan yang melebar memakan lantai.",
+      "note": "Tinggi ke atas, bukan melebar ke samping"
+    },
+    {
+      "type": "point",
+      "photo": "assets/photos/p4/08-tes.jpg",
+      "numeral": "07",
+      "kicker": "SEBELUM TEMPEL",
+      "headline": ["Tes 48 jam", "di area", "tersembunyi"],
+      "body": "Sebelum menempel stiker atau wallpaper, uji satu potong kecil di dalam lemari selama 48 jam. Kalau catnya ikut terangkat, batalkan.",
+      "note": "Cat kos sering murah dan belum matang"
+    },
+    {
+      "type": "cta",
+      "photo": "assets/photos/p4/09-cta.jpg",
+      "numeral": "",
+      "kicker": "SIMPAN DULU",
+      "headline": ["Cek kontrak", "sebelum bor"],
+      "body": "Baca klausul soal perubahan dan paku di perjanjian sewa. Kalau tidak jelas, tanya pemilik secara tertulis.",
+      "footer": "Follow buat part berikutnya",
+      "note": ""
+    }
+  ]
+}
