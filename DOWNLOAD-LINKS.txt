@@ -86,3 +86,10 @@ ZIP            https://drive.google.com/file/d/1SQjK5tw8lMwyks1xoL96fwqUXEoHGqoO
 Caption         https://docs.google.com/document/d/19N96l9HxsrQYpMvitaTu9iOSpzH8-ItXbQstMYHVufY/edit
 
 SEMUA 8 PART SELESAI - LENGKAP DI GOOGLE DRIVE
+
+FORMAT POSTER — UJI HOOK A/B (BARU)
+-----------------------------------
+Folder  https://drive.google.com/drive/folders/1StseB_jamxl-lpqrDJOYlcW2AKINF-mK
+Hook A  https://drive.google.com/file/d/17fjbElwLr8JzFDA3xwMJ7cXhM3G4TEzC/view
+Hook B  https://drive.google.com/file/d/17KIhK43WXsWhaG7fW6WfsbPd5_Sl2AYm/view
+Isi: 6 slide poster 1080x1440 + CAPTION.txt (caption & 5 hashtag)

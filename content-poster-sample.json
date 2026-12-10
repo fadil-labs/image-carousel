@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "format": "poster",
+    "canvas": [
+      1080,
+      1440
+    ],
+    "out_dir": "output/poster",
+    "palette": {
+      "gold": "#E3B075"
+    }
+  },
+  "slides": [
+    {
+      "photo": "assets/photos/p3/01-hook.jpg",
+      "line": "Kamar kecil terasa penuh?",
+      "sub": "5 hal yang bikin kamar 3x3 terasa sesak",
+      "focus": 0.4
+    },
+    {
+      "photo": "assets/photos/p3/02-cermin.jpg",
+      "line": "Cermin kekecilan",
+      "sub": "Minimal 2/3 lebar furnitur di depannya",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p3/05-plafon.jpg",
+      "line": "Langit-langit beda warna",
+      "sub": "Bikin kamar terasa terpotong jadi dua",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p3/09-cta.jpg",
+      "line": "Nomor berapa yang kamu punya?",
+      "sub": "",
+      "focus": 0.42
+    }
+  ]
+}

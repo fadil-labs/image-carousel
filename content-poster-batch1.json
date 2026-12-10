@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "format": "poster",
+    "canvas": [1080, 1440],
+    "out_dir": "output/poster-batch1",
+    "palette": { "gold": "#E3B075" }
+  },
+  "slides": [
+    {
+      "photo": "assets/photos/p3/01-hook.jpg",
+      "line": "Kamar 3x3 terasa penuh?",
+      "sub": "Bukan karena barangnya banyak",
+      "focus": 0.40
+    },
+    {
+      "photo": "assets/photos/p3/02-cermin.jpg",
+      "line": "Cermin kekecilan",
+      "sub": "Minimal 2/3 lebar furnitur di depannya",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p3/03-kaki.jpg",
+      "line": "Kaki furnitur tak terlihat",
+      "sub": "Kamar terasa lebih pendek dari aslinya",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p3/05-plafon.jpg",
+      "line": "Langit-langit beda warna",
+      "sub": "Ruang terasa terpotong jadi dua",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p3/07-jalur.jpg",
+      "line": "Jalur di bawah 75 cm",
+      "sub": "Kamar terasa sempit meski masih muat",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p3/09-cta.jpg",
+      "line": "Nomor berapa yang kamu punya?",
+      "sub": "",
+      "focus": 0.42
+    }
+  ]
+}
