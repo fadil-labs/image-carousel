@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "format": "poster",
+    "canvas": [
+      1080,
+      1440
+    ],
+    "out_dir": "output/batch-react/p3-kos-tanpa-bor",
+    "palette": {
+      "gold": "#E3B075"
+    }
+  },
+  "slides": [
+    {
+      "photo": "assets/photos/p4/09-cta.jpg",
+      "line": "Kos tak boleh bor dinding?",
+      "sub": "7 trik tanpa satu lubang pun",
+      "focus": 0.4
+    },
+    {
+      "photo": "assets/photos/p4/02-beban.jpg",
+      "line": "Command strip ada batas beban",
+      "sub": "Large 4 pon per set, heavy duty 16 pon",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p4/03-lepas.jpg",
+      "line": "Tarik tab lurus ke bawah",
+      "sub": "Bukan ke luar. Ini yang bikin cat rusak",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p4/04-tension.jpg",
+      "line": "Tension rod nol lubang",
+      "sub": "Mulai Rp15 ribu, tanpa sekrup",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p4/06-lampu.jpg",
+      "line": "Jangan ganti lampu plafon kos",
+      "sub": "Tambah satu lampu hangat saja",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p4/09-cta.jpg",
+      "line": "Tes 48 jam sebelum menempel",
+      "sub": "Di area yang tak kelihatan",
+      "focus": 0.42
+    }
+  ]
+}

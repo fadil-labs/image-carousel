@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "format": "poster",
+    "canvas": [
+      1080,
+      1440
+    ],
+    "out_dir": "output/batch-react/p2-beli-dulu",
+    "palette": {
+      "gold": "#E3B075"
+    }
+  },
+  "slides": [
+    {
+      "photo": "assets/photos/p5/09-cta.jpg",
+      "line": "Barang ini terasa murah?",
+      "sub": "Padahal mahal di kemudian hari",
+      "focus": 0.4
+    },
+    {
+      "photo": "assets/photos/p5/02-particleboard.jpg",
+      "line": "Lemari particleboard",
+      "sub": "Menggelembung kena air, tak bisa diservis",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p5/03-set.jpg",
+      "line": "Furnitur satu set",
+      "sub": "Ruangan terasa seperti showroom toko",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p5/04-foto.jpg",
+      "line": "Bagus di feed",
+      "sub": "Belum tentu enak dipakai",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p5/07-cat.jpg",
+      "line": "Cat warna yang lagi tren",
+      "sub": "Terasa jadul dua tahun lagi",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p5/09-cta.jpg",
+      "line": "5 tahun lagi masih suka?",
+      "sub": "Kalau ragu, jangan checkout",
+      "focus": 0.42
+    }
+  ]
+}

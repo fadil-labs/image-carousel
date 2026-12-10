@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "format": "poster",
+    "canvas": [
+      1080,
+      1440
+    ],
+    "out_dir": "output/batch-react/p5-kamar-3x3",
+    "palette": {
+      "gold": "#E3B075"
+    }
+  },
+  "slides": [
+    {
+      "photo": "assets/photos/p6/09-cta.jpg",
+      "line": "Kamar 3x3 budget Rp300 ribu?",
+      "sub": "Ini pembagiannya",
+      "focus": 0.4
+    },
+    {
+      "photo": "assets/photos/p6/02-sprei.jpg",
+      "line": "Sprei polos netral",
+      "sub": "Rp80.000. Kasur menutupi bidang terbesar",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p6/03-lampu.jpg",
+      "line": "Satu lampu warm white",
+      "sub": "Rp30.000. Lampu kos bikin terasa kantor",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p6/04-foto.jpg",
+      "line": "Cetak foto sendiri",
+      "sub": "Rp35.000. Tempel, tanpa bor",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p6/05-rak.jpg",
+      "line": "Rak tempel vertikal",
+      "sub": "Rp43.000. Naik ke dinding, bukan lantai",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p6/09-cta.jpg",
+      "line": "Total pas Rp300.000",
+      "sub": "Urutkan dari yang paling terlihat",
+      "focus": 0.42
+    }
+  ]
+}

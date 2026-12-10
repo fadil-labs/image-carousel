@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "format": "poster",
+    "canvas": [
+      1080,
+      1440
+    ],
+    "out_dir": "output/batch-react/p6-pindah-kos",
+    "palette": {
+      "gold": "#E3B075"
+    }
+  },
+  "slides": [
+    {
+      "photo": "assets/photos/p8/09-cta.jpg",
+      "line": "Baru pindah kos?",
+      "sub": "Jangan beli dekorasi dulu",
+      "focus": 0.4
+    },
+    {
+      "photo": "assets/photos/p8/02-bersih.jpg",
+      "line": "Bersihkan dulu",
+      "sub": "Kamar yang kelihatan bersih belum tentu bebas debu",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p8/03-fasilitas.jpg",
+      "line": "Cek fasilitas kos",
+      "sub": "Jangan beli dua kali",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p8/04-tidur.jpg",
+      "line": "Tidur dan mandi dulu",
+      "sub": "Idealnya punya 2 set sprei",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p8/05-colokan.jpg",
+      "line": "Colokan tambahan",
+      "sub": "Yang paling sering terlupa",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p8/09-cta.jpg",
+      "line": "Dekorasi itu langkah ke-6",
+      "sub": "Bukan ke-1",
+      "focus": 0.42
+    }
+  ]
+}

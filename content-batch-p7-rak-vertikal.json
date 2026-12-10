@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "format": "poster",
+    "canvas": [
+      1080,
+      1440
+    ],
+    "out_dir": "output/batch-react/p7-rak-vertikal",
+    "palette": {
+      "gold": "#E3B075"
+    }
+  },
+  "slides": [
+    {
+      "photo": "assets/photos/p3/08-multifungsi.jpg",
+      "line": "Kamar kecil, lantai penuh?",
+      "sub": "Naik ke dinding, bukan melebar",
+      "focus": 0.4
+    },
+    {
+      "photo": "assets/photos/p3/06-lemari.jpg",
+      "line": "Lemari tinggi ramping",
+      "sub": "200-240 cm, bukan yang melebar",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p3/07-jalur.jpg",
+      "line": "Sisakan jalur 75-90 cm",
+      "sub": "Di bawah itu terasa sesak",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p3/04-besar.jpg",
+      "line": "Satu furnitur besar",
+      "sub": "Lebih baik dari lima yang kecil",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p3/08-multifungsi.jpg",
+      "line": "Pilih yang multifungsi",
+      "sub": "Satu barang, dua fungsi",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p3/09-cta.jpg",
+      "line": "Kamu paling parah di nomor berapa?",
+      "sub": "Jawab di komentar",
+      "focus": 0.42
+    }
+  ]
+}

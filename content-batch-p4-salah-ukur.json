@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "format": "poster",
+    "canvas": [
+      1080,
+      1440
+    ],
+    "out_dir": "output/batch-react/p4-salah-ukur",
+    "palette": {
+      "gold": "#E3B075"
+    }
+  },
+  "slides": [
+    {
+      "photo": "assets/photos/p2/09-cta.jpg",
+      "line": "Ruangan terasa aneh?",
+      "sub": "Biasanya bukan salah warnanya",
+      "focus": 0.4
+    },
+    {
+      "photo": "assets/photos/p2/02-sofa-nempel.jpg",
+      "line": "Sofa nempel dinding",
+      "sub": "Kamar terasa lebih sempit dari aslinya",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p2/05-satu-tinggi.jpg",
+      "line": "Semua digantung satu tinggi",
+      "sub": "Dinding terasa rata dan membosankan",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p2/06-bantal.jpg",
+      "line": "Terlalu banyak bantal",
+      "sub": "Sofa jadi tak bisa diduduki",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p2/07-dinding-kosong.jpg",
+      "line": "Dinding dibiarkan kosong",
+      "sub": "Ruangan kehilangan titik fokus",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p2/09-cta.jpg",
+      "line": "Berapa yang kamu punya?",
+      "sub": "Coba hitung sekarang",
+      "focus": 0.42
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "series": "NICE HOME LIVING",
+    "format": "poster",
+    "canvas": [
+      1080,
+      1440
+    ],
+    "out_dir": "output/batch-react/p1-cahaya-mahal",
+    "palette": {
+      "gold": "#E3B075"
+    }
+  },
+  "slides": [
+    {
+      "photo": "assets/photos/p7/09-cta.jpg",
+      "line": "Ruangan terasa datar malam hari?",
+      "sub": "Bukan karena kurang terang",
+      "focus": 0.4
+    },
+    {
+      "photo": "assets/photos/p7/03-ambient.jpg",
+      "line": "Cahaya dasar",
+      "sub": "800 lumen, cukup untuk berjalan",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p7/04-task.jpg",
+      "line": "Cahaya kerja",
+      "sub": "2-3x lebih terang, satu titik saja",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p7/05-aksen.jpg",
+      "line": "Cahaya aksen",
+      "sub": "Di bawah 200 lumen, buat mata istirahat",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p7/06-kelvin.jpg",
+      "line": "Jangan campur 2700K & 4000K",
+      "sub": "Terasa salah meski tak tahu kenapa",
+      "focus": 0.42
+    },
+    {
+      "photo": "assets/photos/p7/09-cta.jpg",
+      "line": "Matikan lampu plafon malam ini",
+      "sub": "Gratis, dan bedanya langsung terasa",
+      "focus": 0.42
+    }
+  ]
+}
